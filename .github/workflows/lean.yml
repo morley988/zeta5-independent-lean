@@ -3,7 +3,15 @@ name: Lean build and audit
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'manuscript/*.tex'
+      - 'manuscript/*.pdf'
   pull_request:
+    paths-ignore:
+      - 'README.md'
+      - 'manuscript/*.tex'
+      - 'manuscript/*.pdf'
   workflow_dispatch:
 
 permissions:
